@@ -1,4 +1,6 @@
-Function : new
+    ----------------------------------------------------------------------------------------------------------------------------------------------
+    
+    Function : new
     Instanciate inidbi object
     Usage: _inidbi = ["new", _databasename] call OO_INIDBI;
     Param: string - the databasename to use. Databasename will be used as name of file on computer
